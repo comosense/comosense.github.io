@@ -4,7 +4,7 @@ A collection of software projects and tools developed by CoMoSense.
 
 ## [Calculator](https://github.com/comosense/Calculator)
 
-A scientific calculator designed specifically for Wear OS smartwatches.
+A simple Wear OS calculator for everything from everyday arithmetic to scientific functions.
 
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.gmail.comosense.calculator)
 
