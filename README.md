@@ -7,6 +7,7 @@ A collection of software projects and tools developed by CoMoSense.
 A simple Wear OS calculator for everything from everyday arithmetic to scientific functions.
 
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.gmail.comosense.calculator)
+[Get it on Google Play](https://play.google.com/store/apps/details?id=com.gmail.comosense.calculator)
 
 * **Keypad layout**: Optimized for round smartwatch displays
 * **Scientific functions**: Roots, powers, factorials, logs & trig (RAD/DEG)
